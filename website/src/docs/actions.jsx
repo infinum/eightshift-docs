@@ -26,7 +26,7 @@ function SubmitSuccessAction ({ filter }) {
 
 			<CodeBlock language="php">
 				{reformatCode(`
-					add_action('es_forms_integrations_${filter}_submit_success', [$this, 'onFormSubmitSuccess'], 10, 2);
+					add_action('es_forms_integrations_${filter}_submit_success', 'onFormSubmitSuccess', 10, 2);
 
 					/**
 					 * Runs after a successful form submission.
@@ -36,7 +36,7 @@ function SubmitSuccessAction ({ filter }) {
 					 *
 					 * @return void
 					 */
-					public function onFormSubmitSuccess(array $formDetails, string $formId): void
+					function onFormSubmitSuccess(array $formDetails, string $formId): void
 					{
 						// Example: log the submission.
 						\\error_log('Form ' . $formId . ' submitted successfully.');
