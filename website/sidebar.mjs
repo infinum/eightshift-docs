@@ -581,6 +581,10 @@ export default [
 							{
 								"label": "Pipedrive",
 								"link": "/forms/integrations/pipedrive"
+							},
+							{
+								"label": "Spotler Mail+",
+								"link": "/forms/integrations/spotler"
 							}
 						],
 						"collapsed": true
@@ -691,6 +695,10 @@ export default [
 											{
 												"label": "Pardot",
 												"link": "/forms/php/global-variables/integrations/pardot"
+											},
+											{
+												"label": "Spotler Mail+",
+												"link": "/forms/php/global-variables/integrations/spotler"
 											}
 										],
 										"collapsed": true
@@ -1161,6 +1169,10 @@ export default [
 											{
 												"label": "Pardot",
 												"link": "/forms/php/filters/integrations/pardot"
+											},
+											{
+												"label": "Spotler Mail+",
+												"link": "/forms/php/filters/integrations/spotler"
 											}
 										],
 										"collapsed": true
@@ -1319,6 +1331,10 @@ export default [
 											{
 												"label": "Pardot",
 												"link": "/forms/php/actions/integrations/pardot"
+											},
+											{
+												"label": "Spotler Mail+",
+												"link": "/forms/php/actions/integrations/spotler"
 											},
 											{
 												"label": "Custom",

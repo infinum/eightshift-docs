@@ -1,0 +1,53 @@
+---
+title: "Spotler Mail+"
+slug: "forms/integrations/spotler"
+description: "Spotler Mail+ is an email marketing platform for managing contacts, permissions and campaigns."
+---
+Spotler Mail+ is an email marketing platform for managing contacts, permissions and campaigns.
+
+### Website
+
+* [Visit website](https://spotler.com)
+
+### API Version
+
+* Spotler Mail+ REST API (`https://restapi.mailplus.nl/integrationservice`)
+
+### API Documentation
+
+* [Documentation](https://restdoc.mailplus.nl/doc)
+* [How to activate the REST API](https://mailplus.spotler.help/hc/en-us/articles/360035232913-How-do-I-activate-the-REST-API)
+
+### Integration type
+
+* Form builder provided by the service.
+* Fields come from the contact properties of your account (`GET /contact/properties/list`). Submitting a form calls `POST /subscription/subscribe`.
+* Each form subscribes contacts to the Mail+ permission selected in the editor. Every entry of every `set` contact property is one selectable item there.
+* Visitors can also opt in to entries of other `set` properties when the form shows them as checkboxes.
+* E-mail is required. Other synced fields start hidden in the editor.
+
+### Authentication
+
+* One-legged OAuth 1.0a (HMAC-SHA1) with a consumer key and secret.
+
+### Supported fields
+
+| Mail+ property type            | Forms field                                                       |
+| ------------------------------ | ----------------------------------------------------------------- |
+| `string`, `postcode`, `gender` | Text input                                                        |
+| `email`                        | E-mail input with e-mail validation                               |
+| `int`, `money`                 | Number input                                                      |
+| `mobNr`                        | Phone                                                             |
+| `date`, `birthdate`            | Date                                                              |
+| `dateTime`                     | Date and time                                                     |
+| `set`                          | Checkboxes (other permission and interest sets shown in the form) |
+
+### Not supported
+
+* Tags
+* Double opt-in
+
+### Security
+
+* Only fields that are in the form and known to Mail+ are sent.
+* The selected permission comes only from the form, never from the request.
